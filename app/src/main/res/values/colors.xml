@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1E88E5</color>           <!-- Bright blue for main buttons and headers -->
+    <color name="primary_variant">#1565C0</color>   <!-- Darker blue for pressed states -->
+    <color name="secondary">#00ACC1</color>         <!-- Teal accent for highlights -->
+    <color name="secondary_variant">#00838F</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F5F5F5</color>       <!-- Light gray app background -->
+    <color name="surface">#FFFFFF</color>          <!-- Cards and panels -->
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>     <!-- Dark gray text -->
+    <color name="text_secondary">#757575</color>   <!-- Lighter gray text -->
+    <color name="text_on_primary">#FFFFFF</color>  <!-- White text on buttons -->
+
+    <!-- Alerts / Feedback -->
+    <color name="error">#D32F2F</color>            <!-- Red for errors -->
+    <color name="success">#388E3C</color>          <!-- Green for success messages -->
+    <color name="warning">#FBC02D</color>          <!-- Yellow for warnings -->
+
+    <!-- Buttons / Interactive elements -->
+    <color name="button_enabled">#1E88E5</color>
+    <color name="button_disabled">#90CAF9</color>
+
+    <!-- Map / Location colors (even if you’re faking it) -->
+    <color name="driver_marker">#FF5722</color>    <!-- Orange for driver icon -->
+    <color name="user_marker">#4CAF50</color>      <!-- Green for user icon -->
+</resources>
